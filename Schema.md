@@ -17,6 +17,9 @@
 | user_id  | integer  |  not null/foreign key |
 | spot_id  |  integer | not null/foreign key  |
 
+* user_id is a foreign key, references 'users' table primary key.
+* spot_id is a foreign key, references 'spots' table primary key.
+
 ### Spots
 | column_name  |  data_type | index/key/presence  |  
 |---|---|---|
@@ -25,6 +28,8 @@
 | type  |  string | not null  |
 | host_id  |  integer | not null/foreign key  |
 
+* host_id is a foreign key, references 'spots' table primary key.
+
 ### Reviews
 | column_name  |  data_type | index/key/presence  |  
 |---|---|---|
@@ -32,3 +37,5 @@
 | user_id  | integer  |  not null/foreign key |
 | spot_id  |  integer | not null/foreign key  |
 | parent_review_id  |  integer | foreign key  |
+
+* parent_review_id is a foreign key, references 'reviews' id, may be null for top level reviews.
