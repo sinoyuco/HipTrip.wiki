@@ -6,6 +6,7 @@
 |---|---|---|
 | id  | integer  | primary key  |
 | username  | string  |  not null/unique/indexed |
+| email  | string  |  not null/unique|
 | password  |  string | not null  |
 | password_digest | string  | not null  |
 | session_token  | string  | not null/indexed  |
