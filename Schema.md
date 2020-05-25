@@ -32,6 +32,7 @@
 | id  | integer  | primary key  |
 | name  | string  |  not null |
 | price  | integer  |  not null |
+| city  | string  |  not null |
 | state  | string  |  not null |
 | category  |  string | not null  |
 | host_id  |  integer | not null/foreign key  |
