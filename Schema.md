@@ -34,6 +34,8 @@
 | column_name  |  data_type | index/key/presence  |  
 |---|---|---|
 | id  | integer  | primary key  |
+| title  | string  | not null  |
+| body  | string  | not null  |
 | user_id  | integer  |  not null/foreign key |
 | spot_id  |  integer | not null/foreign key  |
 | parent_review_id  |  integer | foreign key  |
