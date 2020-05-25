@@ -19,6 +19,8 @@
 | id  | integer  | primary key  |
 | user_id  | integer  |  not null/foreign key |
 | spot_id  |  integer | not null/foreign key  |
+| start_date  |  datetime | not null  |
+| end_date  |  datetime | not null  |
 | status  |  string | not null  |
 | created_at  |  datetime | not null  |
 | updated_at  |  datetime | not null  |
