@@ -1,1 +1,27 @@
-Welcome to the HipTrip wiki!
+## MVP LIST
+
+  1. Hosting on Heroku (06/01/2020 - 1 day)
+
+  2. User sign up and Login (Authentication) (06/02/2020 - 1 day)
+	-Landing page has links for ’Login’ and ‘SignUp’ pages.
+	-Users need to be logged in to host or rent a camping spot.
+	-Search and map functionality will still work for users that are not logged in.
+	-Should remember returning user, and their previous activity on the page using session tokens.
+  
+
+  3. Spots (06/03/2020 - 2 days)
+	
+
+  4. Bookings (06/05/2020 - 2 days)
+
+
+  5. Spot search by location and availability, Google Maps on search (06/07/2020 - 2 days)
+	- Spots can be searched for 
+
+  6. Reviews (06/09/2020 - 2 days)
+	-Users can leave review for spots they have visited while logged in
+	-Hosts can also leave reviews (as child reviews of the original) to users who have visited their spot.
+
+  7. User/host profiles(06/11/2020 - 1 day)
+ 
+  8.Production README ((06/12/2020 - 1 day)
