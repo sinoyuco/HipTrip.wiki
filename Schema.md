@@ -29,7 +29,7 @@
 |---|---|---|
 | id  | integer  | primary key  |
 | name  | string  |  not null |
-| type  |  string | not null  |
+| category  |  string | not null  |
 | host_id  |  integer | not null/foreign key  |
 | created_at  |  datetime | not null  |
 | updated_at  |  datetime | not null  |
