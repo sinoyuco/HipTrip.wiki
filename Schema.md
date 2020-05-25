@@ -18,9 +18,11 @@
 | id  | integer  | primary key  |
 | user_id  | integer  |  not null/foreign key |
 | spot_id  |  integer | not null/foreign key  |
+| status  |  string | not null  |
 | created_at  |  datetime | not null  |
 | updated_at  |  datetime | not null  |
 
+* booking 'status' can be 'approved','pending approval' or 'rejected'.
 * user_id is a foreign key, references 'users' table primary key.
 * spot_id is a foreign key, references 'spots' table primary key.
 
