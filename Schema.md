@@ -39,5 +39,7 @@
 | user_id  | integer  |  not null/foreign key |
 | spot_id  |  integer | not null/foreign key  |
 | parent_review_id  |  integer | foreign key  |
+| created_at  |  datetime | not null  |
+| updated_at  |  datetime | not null  |
 
 * parent_review_id is a foreign key, references 'reviews' id, may be null for top level reviews.
