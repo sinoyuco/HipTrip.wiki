@@ -9,6 +9,8 @@
 | password  |  string | not null  |
 | password_digest | string  | not null  |
 | session_token  | string  | not null/indexed  |
+| created_at  |  datetime | not null  |
+| updated_at  |  datetime | not null  |
 
 ### Bookings
 | column_name  |  data_type | index/key/presence  |  
@@ -16,6 +18,8 @@
 | id  | integer  | primary key  |
 | user_id  | integer  |  not null/foreign key |
 | spot_id  |  integer | not null/foreign key  |
+| created_at  |  datetime | not null  |
+| updated_at  |  datetime | not null  |
 
 * user_id is a foreign key, references 'users' table primary key.
 * spot_id is a foreign key, references 'spots' table primary key.
@@ -27,7 +31,8 @@
 | name  | string  |  not null |
 | type  |  string | not null  |
 | host_id  |  integer | not null/foreign key  |
-
+| created_at  |  datetime | not null  |
+| updated_at  |  datetime | not null  |
 * host_id is a foreign key, references 'spots' table primary key.
 
 ### Reviews
@@ -43,3 +48,5 @@
 | updated_at  |  datetime | not null  |
 
 * parent_review_id is a foreign key, references 'reviews' id, may be null for top level reviews.
+* user_id is a foreign key, references 'users' table primary key.
+* spot_id is a foreign key, references 'spots' table primary key.
