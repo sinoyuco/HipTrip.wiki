@@ -15,6 +15,8 @@
 | created_at  |  datetime | not null  |
 | updated_at  |  datetime | not null  |
 
+* 'bio' and 'trip_count' are displayed in user profiles.
+
 ### Bookings
 | column_name  |  data_type | index/key/presence  |  
 |---|---|---|
