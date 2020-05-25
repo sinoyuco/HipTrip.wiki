@@ -31,11 +31,15 @@
 |---|---|---|
 | id  | integer  | primary key  |
 | name  | string  |  not null |
+| price  | integer  |  not null |
+| state  | string  |  not null |
 | category  |  string | not null  |
 | host_id  |  integer | not null/foreign key  |
 | created_at  |  datetime | not null  |
 | updated_at  |  datetime | not null  |
+
 * host_id is a foreign key, references 'spots' table primary key.
+* category can be of 5 types: ['Tent Camping','RV Park', 'Glamping', 'Beach Camping', Lake Camping']
 
 ### Reviews
 | column_name  |  data_type | index/key/presence  |  
