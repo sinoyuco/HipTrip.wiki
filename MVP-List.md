@@ -18,7 +18,8 @@
           -A booking belongs to both a user and a spot.
 
 ## **5. Spot search by location and availability, Google Maps on search (06/07/2020 - 2 days)**
-	- Spots that have already been booked for a specific date cannot be booked by another user.
+        -Search bar queries will provide results of spots that fit the query.
+	-Spots that have already been booked for a specific date cannot be booked by another user.
 
 ## **6. Reviews (06/09/2020 - 2 days)**
 	-Users can leave review for spots they have visited while logged in
