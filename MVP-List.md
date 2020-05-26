@@ -11,10 +11,11 @@
 
 ## **3. Spots (06/03/2020 - 2 days)**
 	-Spot pages contain information about camping site essentials and amenities as well as pricing.
+        -Spot pages contain date selections to request a booking.
 
 ## **4. Bookings (06/05/2020 - 2 days)**
           -Users can book places spots for their selected date ranges that prove available.
-          -A booking belongs to both a user and a spot and acts 
+          -A booking belongs to both a user and a spot.
 
 ## **5. Spot search by location and availability, Google Maps on search (06/07/2020 - 2 days)**
 	- Spots that have already been booked for a specific date cannot be booked by another user.
