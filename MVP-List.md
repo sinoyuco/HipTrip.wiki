@@ -7,6 +7,7 @@
         -Users need to be logged in to host or rent a camping spot.
         -Search and map functionality will still work for users that are not logged in.
         -Should remember returning user, and their previous activity on the page using session tokens.
+        -Non-logged in users can see spots and review but cannot make reservations and create spots.
   
 
 ## **3. Spots (06/03/2020 - 2 days)**
@@ -14,8 +15,9 @@
         -Spot pages contain date selections to request a booking.
 
 ## **4. Bookings (06/05/2020 - 2 days)**
-          -Users can book places spots for their selected date ranges that prove available.
-          -A booking belongs to both a user and a spot.
+         -Users can book places spots for their selected date ranges that prove available.
+         -A booking belongs to both a user and a spot.
+         -A booking can be edited.
 
 ## **5. Spot search by location and availability, Google Maps on search (06/07/2020 - 2 days)**
         -Search bar queries will provide results of spots that fit the query.
