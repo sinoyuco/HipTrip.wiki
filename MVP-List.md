@@ -17,7 +17,8 @@
 ## **4. Bookings (06/05/2020 - 2 days)**
          -Users can book places spots for their selected date ranges that prove available.
          -A booking belongs to both a user and a spot.
-         -A booking can be edited.
+         -A booking has full CRUD functionality and can be edited.
+         
 
 ## **5. Spot search by location and availability, Google Maps on search (06/07/2020 - 2 days)**
         -Search bar queries will provide results of spots that fit the query.
