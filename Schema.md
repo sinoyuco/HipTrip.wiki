@@ -45,8 +45,8 @@
 | price  | integer  |  not null |
 | city  | string  |  not null |
 | state  | string  |  not null |
-| latitude  | string  |  not null |
-| longitude  | string  |  not null |
+| latitude  | float  |  not null |
+| longitude  | float  |  not null |
 | category  |  string | not null  |
 | host_id  |  integer | not null/foreign key  |
 | created_at  |  datetime | not null  |
@@ -61,6 +61,7 @@
 | id  | integer  | primary key  |
 | title  | string  | not null  |
 | body  | string  | not null  |
+| rating  | integer  | not null  |
 | user_id  | integer  |  not null/foreign key |
 | spot_id  |  integer | not null/foreign key  |
 | parent_review_id  |  integer | foreign key  |
@@ -72,6 +73,19 @@
 * spot_id is a foreign key, references 'spots' table primary key.
 
 ### Amenities
+| column_name  |  data_type | index/key/presence  |  
+|---|---|---|
+| id  | integer  | primary key  |
+| title  | string  | not null  |
+| body  | string  | not null  |
+| user_id  | integer  |  not null/foreign key |
+| spot_id  |  integer | not null/foreign key  |
+| parent_review_id  |  integer | foreign key  |
+| created_at  |  datetime | not null  |
+| updated_at  |  datetime | not null  |
+
+
+### Essentials
 | column_name  |  data_type | index/key/presence  |  
 |---|---|---|
 | id  | integer  | primary key  |
