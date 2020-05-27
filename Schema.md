@@ -7,6 +7,8 @@
 | id  | integer  | primary key  |
 | username  | string  |  not null/unique/indexed |
 | email  | string  |  not null/unique|
+| fname  | string  |  not null|
+| lname  | string  |  not null|
 | bio  | string  | not null |
 | trip_count  | integer  | not null |
 | password  |  string | not null  |
@@ -25,6 +27,8 @@
 | spot_id  |  integer | not null/foreign key  |
 | start_date  |  datetime | not null  |
 | end_date  |  datetime | not null  |
+| num_guests  |  integer | not null  |
+| total_price  |  integer | not null  |
 | status  |  string | not null  |
 | created_at  |  datetime | not null  |
 | updated_at  |  datetime | not null  |
@@ -41,6 +45,8 @@
 | price  | integer  |  not null |
 | city  | string  |  not null |
 | state  | string  |  not null |
+| latitude  | string  |  not null |
+| longitude  | string  |  not null |
 | category  |  string | not null  |
 | host_id  |  integer | not null/foreign key  |
 | created_at  |  datetime | not null  |
@@ -64,3 +70,15 @@
 * parent_review_id is a foreign key, references 'reviews' id, may be null for top level reviews.
 * user_id is a foreign key, references 'users' table primary key.
 * spot_id is a foreign key, references 'spots' table primary key.
+
+### Amenities
+| column_name  |  data_type | index/key/presence  |  
+|---|---|---|
+| id  | integer  | primary key  |
+| title  | string  | not null  |
+| body  | string  | not null  |
+| user_id  | integer  |  not null/foreign key |
+| spot_id  |  integer | not null/foreign key  |
+| parent_review_id  |  integer | foreign key  |
+| created_at  |  datetime | not null  |
+| updated_at  |  datetime | not null  |
