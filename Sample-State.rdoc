@@ -2,9 +2,13 @@
 
 {
   entities: {
-    chirps: {
+    users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
-        likerIds: [11,25],
+        fname: "John",
+        lname: "Doe",
+        email: "johndoe@gmail.com",
+        booking_ids:[1,3]
+         }
+
+
