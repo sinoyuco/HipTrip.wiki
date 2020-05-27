@@ -142,9 +142,9 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
-  },
-  session: { currentUserId: 25 }
+    signup: ["Usernames must be unique, enter another username"]
+    },
+  session: { currentUserId: 73 }
 }
 
 
