@@ -8,7 +8,62 @@
         fname: "John",
         lname: "Doe",
         email: "johndoe@gmail.com",
-        booking_ids:[1,3]
-         }
+        bio: "Hello, my name is John and I travel the world. I have been to 23 countries and ..."
+        booking_ids:[1,3],
+         },
+      2: {
+        id: 1,
+        fname: "Jane",
+        lname: "Jones",
+        bio: "Hello, my name is Jane and I love ..."
+        email: "jane_jones@gmail.com",
+        booking_ids:[2]
+         },
+      3: {
+        id: 1,
+        fname: "Mark",
+        lname: "Buck",
+        bio: "Hello, my name is Mark and I am the host of Red Rock Retreat. Our spot..."
+        email: "markbuck9@gmail.com",
+        booking_ids:[]
+         },
+       },
+    bookings: {
+      1:{
+        id: 1,
+        user_id: 2,
+        spot_id: 2,
+        start_date: 07/07/2020,
+        end_date: 07/10/2020,
+        num_guests: 2,
+        total_price: 200.14,
+        status: 'Approved'
+        },
+      2:{
+        id: 2,
+        user_id: 1,
+        spot_id: 3,
+        start_date: 06/9/2020,
+        end_date: 06/11/2020,
+        num_guests: 1,
+        total_price: 153.99,
+        status: 'Pending Approval'
+        },
+       },
+    spots: {
+      1:{
+        id: 1,
+        name: 'Red Rock Retreat',
+        price: 93.14,
+        city: 'Golden',
+        state: 'Colorado',
+        latitude: 39.7555,
+        longitude: 105.2211,
+        total_price: 200.14,
+        category: 'Glamping',
+        host_id: 3,
+        },
+        
+
 
 
