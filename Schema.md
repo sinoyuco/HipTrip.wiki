@@ -77,7 +77,6 @@
 |---|---|---|
 | id  | integer  | primary key  |
 | spot_id  | integer  | not null/foreign key  |
-| body  | string  | not null  |
 | kitchen  | boolean  | not null  |
 | showers  | boolean  | not null  |
 | picnic_table  | boolean  | not null  |
