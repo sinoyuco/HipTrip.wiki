@@ -104,7 +104,7 @@
 |---|---|---|
 | id  | integer  | primary key  |
 | spot_id  | integer  | not null/foreign key  |
-| lodging_type  | boolean  | not null  |
+| lodging_provided  | string  |   |
 | number_of_guests_allowed  | integer  | not null  |
 | number_of_sites  | integer  | not null  |
 | parking  | boolean  | not null  |
