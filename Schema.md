@@ -76,23 +76,38 @@
 | column_name  |  data_type | index/key/presence  |  
 |---|---|---|
 | id  | integer  | primary key  |
-| title  | string  | not null  |
+| spot_id  | integer  | not null/foreign key  |
 | body  | string  | not null  |
-| user_id  | integer  |  not null/foreign key |
-| spot_id  |  integer | not null/foreign key  |
-| parent_review_id  |  integer | foreign key  |
-| created_at  |  datetime | not null  |
-| updated_at  |  datetime | not null  |
+| kitchen  | boolean  | not null  |
+| showers  | boolean  | not null  |
+| picnic_table  | boolean  | not null  |
+| wifi  | boolean  | not null  |
+| bins  | boolean  | not null  |
+| laundry  | boolean  | not null  |
+| potable_water  | boolean  | not null  |
 
+* spot_id is a foreign key, references 'spots' table primary key.
 
 ### Essentials
 | column_name  |  data_type | index/key/presence  |  
 |---|---|---|
 | id  | integer  | primary key  |
-| title  | string  | not null  |
-| body  | string  | not null  |
-| user_id  | integer  |  not null/foreign key |
-| spot_id  |  integer | not null/foreign key  |
-| parent_review_id  |  integer | foreign key  |
-| created_at  |  datetime | not null  |
-| updated_at  |  datetime | not null  |
+| spot_id  | integer  | not null/foreign key  |
+| campfires_allowed  | boolean  | not null  |
+| toilet  | boolean  | not null  |
+| pets_allowed  | boolean  | not null  |
+
+* spot_id is a foreign key, references 'spots' table primary key.
+
+### Campsite
+| column_name  |  data_type | index/key/presence  |  
+|---|---|---|
+| id  | integer  | primary key  |
+| spot_id  | integer  | not null/foreign key  |
+| lodging_type  | boolean  | not null  |
+| number_of_guests_allowed  | integer  | not null  |
+| number_of_sites  | integer  | not null  |
+| parking  | boolean  | not null  |
+| ada_access  | boolean  | not null  |
+
+* spot_id is a foreign key, references 'spots' table primary key.
