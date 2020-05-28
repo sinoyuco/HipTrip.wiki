@@ -12,6 +12,9 @@ Body Components rendered on the below routes:
    * Login (Modal)
 * /spot/id
     * SpotShow
+        * CampsiteComponent
+        * EssentialsComponent
+        * AmenitiesComponent
     * CreateBookingForm
     * EditBBookingForm
     * ReviewIndex
