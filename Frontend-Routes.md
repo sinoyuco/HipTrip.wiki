@@ -6,11 +6,11 @@ Components are organized as follows:
        * Footer
 
 Body Components rendered on the below routes:
-* /
+* **/**
    * Splash
    * Signup (Modal)
    * Login (Modal)
-* /spot/id
+* **/spot/id**
     * SpotShow
         * CampsiteComponent
         * EssentialsComponent
@@ -21,7 +21,11 @@ Body Components rendered on the below routes:
         * ReviewIndexItem
         * EditReviewForm
     * CreateReviewForm
-* /discover/state
+
+* **/bookings/id **
+   * BookingShow
+
+* **/discover/state**
     * SpotIndex
        * SpotIndexItem
     * MapComponent
