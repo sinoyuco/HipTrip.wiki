@@ -18,7 +18,7 @@ Body Components rendered on the below routes:
         * ReviewIndexItem
         * EditReviewForm
     * CreateReviewForm
-* /search
+* /discover/state
     * SpotIndex
        * SpotIndexItem
     * MapComponent
