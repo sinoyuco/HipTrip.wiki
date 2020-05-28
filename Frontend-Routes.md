@@ -22,7 +22,7 @@ Body Components rendered on the below routes:
         * EditReviewForm
     * CreateReviewForm
 
-* **/bookings/id **
+* **/bookings/id**
    * BookingShow
 
 * **/discover/state**
