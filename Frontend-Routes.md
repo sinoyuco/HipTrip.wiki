@@ -15,8 +15,8 @@ Body Components rendered on the below routes:
     * SpotShow
     * CreateBookingForm
     * EditBBookingForm
-    *ReviewIndex
+    * ReviewIndex
         * ReviewIndexItem
         * EditReviewForm
-    *CreateReviewForm
+    * CreateReviewForm
        
