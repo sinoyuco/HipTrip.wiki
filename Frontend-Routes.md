@@ -10,7 +10,7 @@ Body Components rendered on the below routes:
    * Splash
    * Signup (Modal)
    * Login (Modal)
-* spot/id
+* /spot/id
     * SpotShow
     * CreateBookingForm
     * EditBBookingForm
@@ -18,4 +18,8 @@ Body Components rendered on the below routes:
         * ReviewIndexItem
         * EditReviewForm
     * CreateReviewForm
+* /search
+    * SpotIndex
+       * SpotIndexItem
+    *MapComponent
        
