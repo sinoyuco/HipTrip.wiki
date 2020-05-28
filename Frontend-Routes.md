@@ -10,13 +10,17 @@ Body Components rendered on the below routes:
    * Splash
    * Signup (Modal)
    * Login (Modal)
+
+* **/users/id**
+    * UserShow
+
 * **/spot/id**
     * SpotShow
         * CampsiteComponent
         * EssentialsComponent
         * AmenitiesComponent
     * CreateBookingForm
-    * EditBBookingForm
+    * EditBookingForm
     * ReviewIndex
         * ReviewIndexItem
         * EditReviewForm
