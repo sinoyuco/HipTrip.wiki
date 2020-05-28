@@ -5,3 +5,5 @@ Welcome to the HipTrip wiki!
 [-Schema](https://github.com/sinoyuco/HipTrip/wiki/Schema)
 
 [-Sample State](https://github.com/sinoyuco/HipTrip/wiki/Sample-State)
+
+[-Backend Routes](https://github.com/sinoyuco/HipTrip/wiki/Backend-Routes)
