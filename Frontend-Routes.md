@@ -8,9 +8,8 @@ Components are organized as follows:
 Body Components rendered on the below routes:
 * /
    * Splash
-
-
-
+   * Signup (Modal)
+   * Login (Modal)
 * spot/id
     * SpotShow
     * CreateBookingForm
