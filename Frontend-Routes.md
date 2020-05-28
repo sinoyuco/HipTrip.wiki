@@ -21,5 +21,5 @@ Body Components rendered on the below routes:
 * /search
     * SpotIndex
        * SpotIndexItem
-    *MapComponent
+    * MapComponent
        
