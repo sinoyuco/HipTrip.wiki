@@ -104,35 +104,28 @@
       1:{
         id: 1,
         spot_id: '1',
-        kitchen: true,
-        showers: true,
-        picnic_table: false,
-        wifi: true,
-        bins: false,
-        laundry: true,
-        potable_water: true
-        },
+        amenity_type: kitchen
+         },
+      2:{
+        id: 2,
+        spot_id: '1',
+        amenity_type: wifi
+         },
        ...
        },
     Essentials: {
       1:{
         id: 1,
         spot_id: '1',
-        campfires_allowed: true,
-        toilet: true,
-        pets_allowed: false
-        },
+        amenity_type: campfires
+         },
        ...
        },
     CampSite: {
       1:{
         id: 1,
         spot_id: '1',
-        lodging_provided: 'Camping Tent',
-        number_of_guests_allowed: 3,
-        number_of_sites: 1,
-        parking: true,
-        ada_access: true
+        campsite_property_type: parking
         },
        ...
        },
