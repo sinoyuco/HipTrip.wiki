@@ -77,13 +77,7 @@
 |---|---|---|
 | id  | integer  | primary key  |
 | spot_id  | integer  | not null/foreign key  |
-| kitchen  | boolean  | not null  |
-| showers  | boolean  | not null  |
-| picnic_table  | boolean  | not null  |
-| wifi  | boolean  | not null  |
-| bins  | boolean  | not null  |
-| laundry  | boolean  | not null  |
-| potable_water  | boolean  | not null  |
+| amenity_type  | string  | not null  |
 
 * spot_id is a foreign key, references 'spots' table primary key.
 
@@ -92,9 +86,7 @@
 |---|---|---|
 | id  | integer  | primary key  |
 | spot_id  | integer  | not null/foreign key  |
-| campfires_allowed  | boolean  | not null  |
-| toilet  | boolean  | not null  |
-| pets_allowed  | boolean  | not null  |
+| essential_type  | string  | not null  |
 
 * spot_id is a foreign key, references 'spots' table primary key.
 
@@ -103,10 +95,6 @@
 |---|---|---|
 | id  | integer  | primary key  |
 | spot_id  | integer  | not null/foreign key  |
-| lodging_provided  | string  |   |
-| number_of_guests_allowed  | integer  | not null  |
-| number_of_sites  | integer  | not null  |
-| parking  | boolean  | not null  |
-| ada_access  | boolean  | not null  |
+| campsite_property_type  | string  | not null  |
 
 * spot_id is a foreign key, references 'spots' table primary key.
