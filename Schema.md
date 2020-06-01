@@ -9,6 +9,7 @@
 | email  | string  |  not null/unique|
 | fname  | string  |  not null|
 | lname  | string  |  not null|
+| zip_code | integer | not null |
 | bio  | string  | not null |
 | trip_count  | integer  | not null |
 | password  |  string | not null  |
