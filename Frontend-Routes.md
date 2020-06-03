@@ -14,7 +14,7 @@ Body Components rendered on the below routes:
 * **/users/id**
     * UserShow
 
-* **/spot/id**
+* **/spots/id**
     * SpotShow
         * CampsiteComponent
         * EssentialsComponent
